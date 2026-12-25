@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.n9896027/token-shield",
+  "description": "Non-custodial Solana & Base token risk scanner and swap quote preview over MCP (free tools).",
+  "repository": {
+    "url": "https://github.com/n9896027/token-shield-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "websiteUrl": "https://token-shield.compelyrhglux.workers.dev",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://token-shield.compelyrhglux.workers.dev/mcp"
+    }
+  ]
+}
