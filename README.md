@@ -10,6 +10,39 @@ Non-custodial Solana & Base token contract risk scanner with a swap quote previe
 
 > Zero custody: the service never stores keys or funds. Risk checks are informational and not financial advice.
 
+## 交给你的 AI 一键挂载试跑 / One-Line Setup for Your AI Agent
+
+### Claude Code
+
+```bash
+claude mcp add --transport http token-shield https://token-shield.compelyrhglux.workers.dev/mcp
+```
+
+### Cursor / Windsurf MCP JSON
+
+Cursor 写入 `.cursor/mcp.json`，Windsurf 写入其 MCP 配置文件：
+
+Cursor: save as `.cursor/mcp.json`. Windsurf: paste into its MCP config file.
+
+```json
+{
+  "mcpServers": {
+    "token-shield": {
+      "type": "http",
+      "url": "https://token-shield.compelyrhglux.workers.dev/mcp"
+    }
+  }
+}
+```
+
+### 复制这段提示词试跑 / Copy-paste trial prompt
+
+```
+挂上 token-shield 后，立刻检查我给出的任意 Solana 或 Base 新币合约：扫描 honeypot、买卖税和权限风险，给出 0-100 风险分和红旗证据，并返回一条非托管安全兑换链接。不要索要私钥，不要代管资金。风险检查仅供参考，不构成投资建议。
+
+After token-shield is mounted, instantly check any Solana or Base new-token contract I give you: scan for honeypot, tax, and permission risk, return the 0-100 score with red-flag evidence, and give me a non-custodial safe swap link. Never ask for a private key and never take custody of funds. Risk checks are informational, not financial advice.
+```
+
 ## Endpoints / 端点
 
 | Endpoint | Access | Description |
